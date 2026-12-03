@@ -1,0 +1,4 @@
+author: "Arturlang"
+delete-after: True
+changes:
+  - code_imp: "Fixes an icon caching checksum collision that was causing integration tests to fail."
